@@ -7,7 +7,11 @@
 * [🛡️ Disable Windows Defender](docs/disable-windows-defender.md)
 * [🔻 Requirement](docs/requirement.md)
 * [🤔 Usage](docs/usage.md)
-* [🔧 Fixes](docs/fixes.md)
+
+## FIXES
+
+* [⏱️ Loader Closes By Itself](fixes/loader-closes-by-itself.md)
+* [❌ Error 30](fixes/error-30.md)
 
 ## CONTACTS
 
