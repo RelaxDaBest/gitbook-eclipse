@@ -9,11 +9,9 @@ metaLinks:
 
 * <mark style="color:red;">**Press The**</mark> <mark style="color:blue;">**DELETE**</mark> <mark style="color:red;">**Key On Your Keyboard To Hide The Menu.**</mark>
 
+<figure><img src="../.gitbook/assets/https___content.gitbook.com_content_kMT44EyBMx6IfbQLh0sh_blobs_EWjKty7HNNSMVPk6WQWd_Sans%20titre.png" alt=""><figcaption></figcaption></figure>
+
 #### <mark style="color:green;">Sign-Up</mark>
-
-<figure><img src="/broken/files/g0TCD4K5iGWYb4yTS5xf" alt=""><figcaption></figcaption></figure>
-
-{% embed url="https://blossom.re/Login/Login.php" %}
 
 1. <mark style="color:yellow;">Click the link above</mark> to reach the [sign-up page](https://magicbullet.re/Login/Login.php).
 2. Enter your username, email, password, and <mark style="color:orange;">invite key</mark>.
