@@ -7,6 +7,7 @@
 * [🛡️ Disable Windows Defender](docs/disable-windows-defender.md)
 * [🔻 Requirement](docs/requirement.md)
 * [🤔 Usage](docs/usage.md)
+* [🔧 Fixes](docs/fixes.md)
 
 ## CONTACTS
 
